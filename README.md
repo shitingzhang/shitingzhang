@@ -18,6 +18,12 @@
 - So I started learning **Python and SQL** to explore questions like this one.
 - When two facilities offer different kinds of therapy, **how often do patients go home?**
 
+### What I’m up to
+
+- 🔎 I’m studying therapy patterns in [**Inpatient Rehab Analytics**](https://github.com/shitingzhang/inpatient-rehab-analytics).
+- 📊 I built a [**Power BI dashboard**](https://github.com/shitingzhang/inpatient-rehab-analytics/blob/main/reports/figures/dashboard_therapy_mix.png) to share what I found across 938 rehab facilities.
+- 🌱 I’m exploring how **AI** could help clinicians track the goals patients care about.
+- 💬 Working on something in **rehab or health data**? [I’d love to hear about it.](mailto:zhangshiting26@gmail.com)
 
 ## 🔭 What I'm Working On
 
