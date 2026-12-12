@@ -1,9 +1,13 @@
-# Hi, I’m Shiting Zhang 👋
+<h1 align="center">Hi, I’m Shiting Zhang 👋</h1>
+
+<p align="center"><em>Exploring the intersection of Rehabilitation, Data Science &amp; AI.</em></p>
 
 <p align="center">
-  <a href="https://www.instagram.com/zst_1214/"><img src="assets/instagram.svg" width="44" height="44" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/shiting-zhang05/"><img src="assets/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shiting-zhang05/"><img src="assets/linkedin.svg" width="44" height="44" alt="LinkedIn"></a>
+  <a href="mailto:zhangshiting26@gmail.com"><img src="assets/gmail.svg" width="32" height="32" alt="Email Shiting Zhang"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/zst_1214/"><img src="assets/instagram.svg" width="32" height="32" alt="Instagram"></a>
 </p>
 
 ## About Me
