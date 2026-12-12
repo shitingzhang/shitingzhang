@@ -1,9 +1,9 @@
 # Hi, I’m Shiting Zhang 👋
 
 <p align="center">
-  <a href="https://www.instagram.com/zst_1214/"><img src="https://img.icons8.com/color/96/instagram-new.png" width="40" height="40" alt="Instagram"></a>
+  <a href="https://www.instagram.com/zst_1214/"><img src="assets/instagram.svg" width="44" height="44" alt="Instagram"></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shiting-zhang05/"><img src="https://img.icons8.com/color/96/linkedin.png" width="40" height="40" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/shiting-zhang05/"><img src="assets/linkedin.svg" width="44" height="44" alt="LinkedIn"></a>
 </p>
 
 ## About Me
