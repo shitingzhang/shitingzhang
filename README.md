@@ -20,7 +20,7 @@ That’s why I’m building and exploring here.
 
 ## 🔭 What I'm Working On
 
-* [**Rehab Analytics**](https://github.com/shitingzhang/rehab-analytics)
+* [**Inpatient Rehab Analytics**](https://github.com/shitingzhang/inpatient-rehab-analytics)
 
 ## 🛠️ Tech Stack
 
