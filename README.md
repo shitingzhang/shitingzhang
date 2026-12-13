@@ -1,16 +1,11 @@
-<h1 align="center">Hi, I’m Shiting Zhang 👋</h1>
+<img src="assets/brooklyn.svg" width="100%" alt="Shiting Zhang — Brooklyn Bridge from morning to night">
 
-<p align="center"><em>Exploring the intersection of Rehabilitation, Data Science &amp; AI.</em></p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/shiting-zhang05/"><img src="assets/linkedin.svg" width="32" height="32" alt="LinkedIn"></a>
-  &nbsp;&nbsp;
-  <a href="mailto:zhangshiting26@gmail.com"><img src="assets/gmail.svg" width="32" height="32" alt="Email Shiting Zhang"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/zst_1214/"><img src="assets/instagram.svg" width="32" height="32" alt="Instagram"></a>
-</p>
-
-## 🪪 About Me
+<h2>
+<a href="https://www.instagram.com/zst_1214/"><img align="right" src="assets/instagram.svg" width="26" height="26" alt="Instagram"></a>
+<a href="mailto:zhangshiting26@gmail.com"><img align="right" src="assets/gmail.svg" width="26" height="26" alt="Email Shiting Zhang"></a>
+<a href="https://www.linkedin.com/in/shiting-zhang05/"><img align="right" src="assets/linkedin.svg" width="26" height="26" alt="LinkedIn"></a>
+🪪 About Me
+</h2>
 
 I'm currently a Rehab student. For the past years, I've gained clinical knowledge and experience on giving patients assessments including hypothesis, reasoning and specific treatment plans. During this process, I'm able to get in touch with the real world Rehab workflows and start to consider what's something beyond just the treatment itself, such as autonomy, informed consent and empathetic care. It's such a amazing feeling to patients who I'm taking care of is getting better day by day. 
 
