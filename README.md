@@ -19,12 +19,11 @@ That’s why I’m building and exploring here.
 - So I started learning **Python and SQL** to explore questions like this one.
 - When two facilities offer different kinds of therapy, **how often do patients go home?**
 
-### What I’m up to
+### Outside of GitHub
 
-- 🔎 I’m studying therapy patterns in [**Inpatient Rehab Analytics**](https://github.com/shitingzhang/inpatient-rehab-analytics).
-- 📊 I built a [**Power BI dashboard**](https://github.com/shitingzhang/inpatient-rehab-analytics/blob/main/reports/figures/dashboard_therapy_mix.png) to share what I found across 938 rehab facilities.
-- 🌱 I’m exploring how **AI** could help clinicians track the goals patients care about.
-- 💬 Working on something in **rehab or health data**? [I’d love to hear about it.](mailto:zhangshiting26@gmail.com)
+- ☕ A quiet moment with my **daily coffee** makes me happy.
+- 🎧 I love exploring a new city on my own, headphones on. I took my [LinkedIn selfie](https://www.linkedin.com/in/shiting-zhang05/) at **Pebble Beach in Brooklyn**.
+- 🌀 I’m quiet at first. My friends would probably laugh if they heard me say that.
 
 ## 🔭 What I'm Working On
 
