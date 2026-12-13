@@ -24,6 +24,7 @@ That’s why I’m building and exploring here.
 - ☕ A quiet moment with my **daily coffee** makes me happy.
 - 🎒 I love exploring a new city on my own. Also a backpacker :)
 - 🌀 I’m quiet at first. My friends would probably laugh if they heard me say that.
+- ⚽ I’ve been playing football since I was 10. **Cristiano Ronaldo (CR7)** is my favorite player.
 
 ## 🔭 What I'm Working On
 
