@@ -21,10 +21,10 @@ That’s why I’m building and exploring here.
 
 ### Me in Real Life
 
-- ☕ A quiet moment with my **daily coffee** makes me happy.
-- 🎒 I love exploring a new city on my own. Also a backpacker :)
-- 🌀 I’m quiet at first. My friends would probably laugh if they heard me say that.
-- ⚽ I’ve been playing football since I was 10. **Cristiano Ronaldo (CR7)** is my favorite player.
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/2615.png?v8" width="18" height="18" align="absmiddle" alt="☕">&nbsp; A quiet moment with my **daily coffee** makes me happy.
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f392.png?v8" width="18" height="18" align="absmiddle" alt="🎒">&nbsp; I love exploring a new city on my own. Also a backpacker :)
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f92d.png?v8" width="18" height="18" align="absmiddle" alt="🤭">&nbsp; I’m quiet at first. My friends would probably laugh if they heard me say that.
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/26bd.png?v8" width="18" height="18" align="absmiddle" alt="⚽">&nbsp; I’ve been playing football since I was 10. **CR7** is my favorite player.
 
 ## 🔭 What I'm Working On
 
