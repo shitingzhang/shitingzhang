@@ -19,7 +19,7 @@ That’s why I’m building and exploring here.
 - So I started learning **Python and SQL** to explore questions like this one.
 - When two facilities offer different kinds of therapy, **how often do patients go home?**
 
-### Me in Real Life
+### Outside of Github
 
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/2615.png?v8" width="18" height="18" align="absmiddle" alt="☕">&nbsp; A quiet moment with my **daily coffee** makes me happy.
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f392.png?v8" width="18" height="18" align="absmiddle" alt="🎒">&nbsp; I love exploring a new city on my own. Also a backpacker :)
