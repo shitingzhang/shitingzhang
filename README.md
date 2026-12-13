@@ -22,7 +22,7 @@ That’s why I’m building and exploring here.
 ### Outside of GitHub
 
 - ☕ A quiet moment with my **daily coffee** makes me happy.
-- 🎧 I love exploring a new city on my own, headphones on. I took my [LinkedIn selfie](https://www.linkedin.com/in/shiting-zhang05/) at **Pebble Beach in Brooklyn**.
+- 🎒 I love exploring a new city on my own, headphones on. I took my [LinkedIn selfie](https://www.linkedin.com/in/shiting-zhang05/) at **Pebble Beach in Brooklyn**.
 - 🌀 I’m quiet at first. My friends would probably laugh if they heard me say that.
 
 ## 🔭 What I'm Working On
