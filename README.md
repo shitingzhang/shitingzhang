@@ -19,7 +19,7 @@ That’s why I’m building and exploring here.
 - So I started learning **Python and SQL** to explore questions like this one.
 - When two facilities offer different kinds of therapy, **how often do patients go home?**
 
-### Outside of GitHub
+### Me in Real Life
 
 - ☕ A quiet moment with my **daily coffee** makes me happy.
 - 🎒 I love exploring a new city on my own. Also a backpacker :)
