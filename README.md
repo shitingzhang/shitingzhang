@@ -7,17 +7,10 @@
 🪪 About Me
 </h2>
 
-I'm currently a Rehab student. For the past years, I've gained clinical knowledge and experience on giving patients assessments including hypothesis, reasoning and specific treatment plans. During this process, I'm able to get in touch with the real world Rehab workflows and start to consider what's something beyond just the treatment itself, such as autonomy, informed consent and empathetic care. It's such a amazing feeling to patients who I'm taking care of is getting better day by day. 
-
-For the rest of my time, I'm always trying to keep my self on the frontier of tech. I can definitely say I'm a huge AI user. From every simple agenda to letting it have a deep analysis of myself, it's becoming a part of my life. So I wonder, how can I bridge AI and healthcare to actually solve some tough problems by using first principles? 
-
-That’s why I’m building and exploring here.
-
-- I’m a **rehabilitation student** who got curious about data.
-- My favorite part of clinical training is seeing patients **make progress day by day**.
-- That got me wondering what happens **after patients leave the hospital**.
-- So I started learning **Python and SQL** to explore questions like this one.
-- When two facilities offer different kinds of therapy, **how often do patients go home?**
+<picture>
+  <source media="(max-width: 680px)" srcset="assets/about-scenes-mobile.svg">
+  <img src="assets/about-scenes.svg" width="100%" alt="In the clinic: As a rehab student, I love seeing patients walk a little farther with a little less help. Working with data: I use Python and SQL to clean up messy data and find patterns I can explain in a single chart. After hours: I’m curious about how AI learns from examples, like recognizing a 7 in someone else’s handwriting.">
+</picture>
 
 ### Outside of Github
 
