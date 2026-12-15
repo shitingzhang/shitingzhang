@@ -25,7 +25,6 @@
 
 ## 🛠️ Tech Stack
 
-* **Languages & Data:** Python (`pandas`, `NumPy`, `scikit-learn`, `statsmodels`), SQL
-* **BI & Visualization:** Power BI, DAX, Excel
+<img src="assets/tech-stack-five.svg" width="406" alt="Python, SQL, Power BI, DAX, Excel">
 
 Feel free to check out my pinned repositories to explore my recent projects and experiments.
