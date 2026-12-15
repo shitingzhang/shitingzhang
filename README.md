@@ -9,7 +9,7 @@
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/about-scenes-mobile.svg">
-  <img src="assets/about-scenes.svg" width="100%" alt="In the clinic: As a rehab student, I love seeing patients walk a little farther with a little less help. Working with data: I use Python and SQL to clean up messy data and find patterns I can explain in a single chart. After hours: I’m curious about how AI learns from examples, like recognizing a 7 in someone else’s handwriting.">
+  <img src="assets/about-scenes.svg" width="100%" alt="In the clinic: As a rehab student, I love seeing patients walk a little farther with a little less help. Working with data: I use Python and SQL to clean up messy data and find patterns I can explain in a single chart. Beyond the Prompt: I’m fascinated by how AI learns, how it evolves, and where we might take it next.">
 </picture>
 
 ### Outside of Github
