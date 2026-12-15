@@ -8,8 +8,8 @@
 </h2>
 
 <picture>
-  <source media="(max-width: 680px)" srcset="assets/about-scenes-mobile.svg?v=48ed22f">
-  <img src="assets/about-scenes.svg?v=48ed22f" width="100%" alt="In the clinic: As a rehab student, I love seeing patients walk a little farther with a little less help. Working with data: I use Python and SQL to clean up messy data and find patterns I can explain in a single chart. Beyond the Prompt: I’m fascinated by how AI learns, how it evolves, and where we might take it next.">
+  <source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/shitingzhang/shitingzhang/48ed22f985de147cf09c7e61065d0111af87661e/assets/about-scenes-mobile.svg">
+  <img src="https://raw.githubusercontent.com/shitingzhang/shitingzhang/48ed22f985de147cf09c7e61065d0111af87661e/assets/about-scenes.svg" width="100%" alt="In the clinic: As a rehab student, I love seeing patients walk a little farther with a little less help. Working with data: I use Python and SQL to clean up messy data and find patterns I can explain in a single chart. Beyond the Prompt: I’m fascinated by how AI learns, how it evolves, and where we might take it next.">
 </picture>
 
 ### Outside of Github
