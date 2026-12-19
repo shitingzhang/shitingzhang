@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/shitingzhang/shitingzhang/93661cb6ef7f514c8e5ce3393086fe443260de61/assets/brooklyn.svg" width="100%" alt="Shiting Zhang — Brooklyn Bridge from morning to night">
+<img src="https://raw.githubusercontent.com/shitingzhang/shitingzhang/64ecdcd89c13ce63dfd7cf673f6b50b0e76edff7/assets/brooklyn.svg" width="100%" alt="Shiting Zhang — Brooklyn Bridge from morning to night">
 
 <h2>
 <a href="https://www.instagram.com/zst_1214/"><img align="right" src="assets/instagram.svg" width="26" height="26" alt="Instagram"></a>
